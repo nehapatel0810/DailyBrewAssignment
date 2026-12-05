@@ -1,0 +1,55 @@
+{
+    "name": "Daily Brew Hazelnut Cold Brew",
+    "image": "assets/daily-brew-hazelnut.png",
+    "subtitle": "A smooth coffee experience with a nutty twist.",
+    "pack": "200 ml × 6 pack",
+    "price": 570,
+    "mrp": 630,
+    "rating": 4.7,
+    "reviewCount": 98,
+    "benefits": [
+        "Rich coffee with a hazelnut-inspired flavour",
+        "Ready-to-drink convenience",
+        "Delicious served chilled or over ice"
+    ],
+    "ingredients": [
+        "Water",
+        "Coffee extract",
+        "Hazelnut flavouring"
+    ],
+    "serving": [
+        "Shake well before opening",
+        "Serve chilled over ice",
+        "Enjoy directly or with milk"
+    ],
+    "faqs": [
+        {
+            "question": "What is included in the pack?",
+            "answer": "The pack contains six bottles of 200 ml Hazelnut Cold Brew."
+        },
+        {
+            "question": "Does it need preparation?",
+            "answer": "No, it is ready to drink. Chill, open and enjoy."
+        },
+        {
+            "question": "How should I serve it?",
+            "answer": "Serve chilled, over ice, or with your preferred milk."
+        },
+        {
+            "question": "What flavour does it have?",
+            "answer": "It has a smooth coffee taste with a hazelnut-inspired flavour."
+        }
+    ],
+    "reviews": [
+        {
+            "name": "Meera",
+            "rating": 5,
+            "comment": "Loved the smooth coffee and nutty flavour."
+        },
+        {
+            "name": "Karan",
+            "rating": 4,
+            "comment": "Tastes great when served cold."
+        }
+    ]
+}

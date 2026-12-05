@@ -1,0 +1,54 @@
+{
+    "name": "Daily Brew Classic Cold Brew",
+    "image": "assets/daily-brew-classic.png",
+    "subtitle": "Smooth, bold coffee. Ready when you are.",
+    "pack": "200 ml × 6 pack",
+    "price": 540,
+    "mrp": 600,
+    "rating": 4.8,
+    "reviewCount": 124,
+    "benefits": [
+        "Smooth and naturally rich coffee taste",
+        "Ready-to-drink convenience",
+        "Perfect for a refreshing coffee break"
+    ],
+    "ingredients": [
+        "Water",
+        "Arabica coffee extract"
+    ],
+    "serving": [
+        "Shake well before opening",
+        "Serve chilled over ice",
+        "Enjoy directly or with milk"
+    ],
+    "faqs": [
+        {
+            "question": "What is included in the pack?",
+            "answer": "The pack contains six bottles of 200 ml Classic Cold Brew."
+        },
+        {
+            "question": "Does it need preparation?",
+            "answer": "No, it is ready to drink. Simply chill, open and enjoy."
+        },
+        {
+            "question": "How should I serve it?",
+            "answer": "Serve chilled, over ice, or with your preferred milk."
+        },
+        {
+            "question": "What are the ingredients?",
+            "answer": "Water and Arabica coffee extract."
+        }
+    ],
+    "reviews": [
+        {
+            "name": "Aarav",
+            "rating": 5,
+            "comment": "Smooth taste and very convenient."
+        },
+        {
+            "name": "Riya",
+            "rating": 4,
+            "comment": "Great chilled coffee for busy mornings."
+        }
+    ]
+}
