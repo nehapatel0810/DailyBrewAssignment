@@ -11,7 +11,7 @@ load_dotenv()
 client = Groq(api_key=os.getenv("GROQ_API_KEY"))
 
 # Load knowledge base
-with open("kb/daily_brew.txt", "r", encoding="utf-8") as file:
+with open("Part B/kb/daily_brew.txt", "r", encoding="utf-8") as file:
     knowledge_base = file.read()
 
 # Split into complete knowledge-base entries
@@ -22,7 +22,7 @@ entries = [
 ]
 
 # Load evaluation questions
-with open("eval/questions.txt", "r", encoding="utf-8") as file:
+with open("Part B/eval/questions.txt", "r", encoding="utf-8") as file:
     questions = [line.strip() for line in file if line.strip()]
 
 # Common words to ignore
@@ -142,7 +142,7 @@ for number, question in enumerate(questions, start=1):
 
 # Save evaluation results
 with open(
-    "eval/improved_results.csv",
+    "Part B/eval/improved_results.csv",
     "w",
     newline="",
     encoding="utf-8"
@@ -154,4 +154,4 @@ with open(
 
 print("\nAll improved tests completed!")
 print("Total questions tested:", len(results))
-print("Results saved in eval/improved_results.csv")
+print("Results saved in Part B/eval/improved_results.csv")

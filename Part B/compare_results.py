@@ -10,8 +10,8 @@ def read_results(filename):
     with open(filename, "r", encoding="utf-8") as file:
         return list(csv.DictReader(file))
 
-baseline = read_results("eval/baseline_results.csv")
-improved = read_results("eval/improved_results.csv")
+baseline = read_results("Part B/eval/baseline_results.csv")
+improved = read_results("Part B/eval/improved_results.csv")
 
 def total(results, column):
     return sum(int(row[column]) for row in results)

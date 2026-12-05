@@ -18,16 +18,18 @@ Implemented keyword-based retrieval to select the three most relevant knowledge-
 
 | Metric | Baseline | Improved |
 |---|---:|---:|
+| Questions tested | 15 | 15 |
 | Total input tokens | 12,051 | 3,891 |
-| Total output tokens | 2,159 | 2,329 |
-| Average latency | 2.88 sec | 0.85 sec |
-| Estimated cost per 1,000 queries | $0.1884 | $0.1000 |
+| Total output tokens | 2,030 | 1,981 |
+| Average latency | 3.29 sec | 0.79 sec |
+| Estimated cost per 1,000 queries | $0.1853 | $0.0916 |
 
 ## 5. Improvements
 - Input token usage reduced by 67.71%.
-- Average response latency reduced by approximately 70.49%.
-- Estimated API cost reduced by 46.92%.
+- Average response latency reduced by approximately 76%.
+- Estimated API cost reduced by 50.54%.
 - Relevant knowledge is retrieved before sending the prompt to the LLM.
+- Both versions successfully completed all 15 evaluation questions.
 
 ## 6. Limitations
 - Keyword retrieval may miss relevant information when customers use unfamiliar words or phrases.

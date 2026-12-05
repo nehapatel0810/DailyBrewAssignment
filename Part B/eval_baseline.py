@@ -8,10 +8,10 @@ from groq import Groq
 load_dotenv()
 client = Groq(api_key=os.getenv("GROQ_API_KEY"))
 
-with open("kb/daily_brew.txt", "r", encoding="utf-8") as file:
+with open("Part B/kb/daily_brew.txt", "r", encoding="utf-8") as file:
     knowledge_base = file.read()
 
-with open("eval/questions.txt", "r", encoding="utf-8") as file:
+with open("Part B/eval/questions.txt", "r", encoding="utf-8") as file:
     questions = [line.strip() for line in file if line.strip()]
 
 results = []
@@ -55,10 +55,10 @@ for number, question in enumerate(questions, start=1):
     print("Output tokens:", response.usage.completion_tokens)
     print("Latency:", round(latency, 2), "seconds")
 
-with open("eval/baseline_results.csv", "w", newline="", encoding="utf-8") as file:
+with open("Part B/eval/baseline_results.csv", "w", newline="", encoding="utf-8") as file:
     writer = csv.DictWriter(file, fieldnames=results[0].keys())
     writer.writeheader()
     writer.writerows(results)
 
 print("\nAll baseline tests completed!")
-print("Results saved in eval/baseline_results.csv")
+print("Results saved in Part B/eval/baseline_results.csv")

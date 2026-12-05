@@ -9,7 +9,7 @@ load_dotenv()
 client = Groq(api_key=os.getenv("GROQ_API_KEY"))
 
 # Load the complete knowledge base
-with open("kb/daily_brew.txt", "r", encoding="utf-8") as file:
+with open("Part B/kb/daily_brew.txt", "r", encoding="utf-8") as file:
     knowledge_base = file.read()
 
 print("Welcome to Brew Buddy!")
