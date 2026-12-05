@@ -145,7 +145,7 @@ DailyBrewAssignment/
 ## 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/nehapatel0810/DailyBrewAssignment.git
 ```
 
 ## 2. Open the Project Folder
