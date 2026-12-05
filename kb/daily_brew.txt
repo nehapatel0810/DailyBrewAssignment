@@ -1,0 +1,80 @@
+
+id: kb-001
+topic: storage
+text: Keep Daily Brew cold brew refrigerated at 2–6°C. Once opened, finish within 7 days. Store coffee beans in an airtight container away from sunlight; use within 4 weeks of opening.
+
+id: kb-002
+topic: brewing
+text: For cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, then strain.
+
+id: kb-003
+topic: health-safety
+text: Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, advise the customer to consult their doctor. Never give medical advice.
+
+id: kb-004
+topic: orders
+text: Orders ship in 1–2 business days. Delivery takes 3–7 business days depending on pin code. For order status, ask for the order number and hand over to the support team.
+
+id: kb-005
+topic: caffeine
+text: One 200 ml bottle of Daily Brew cold brew has about 150 mg caffeine. One cup of our instant coffee has about 60 mg.
+
+id: kb-006
+topic: products
+text: Daily Brew Classic Cold Brew is made for customers who enjoy smooth ready-to-drink coffee.
+
+id: kb-007
+topic: products
+text: Daily Brew coffee beans are available in a 250 g pack.
+
+id: kb-008
+topic: brewing
+text: Use coarse-ground coffee for cold brew. Fine-ground coffee may make the drink cloudy and difficult to filter.
+
+id: kb-009
+topic: serving
+text: Serve Daily Brew cold brew chilled. You can add ice, milk, or water according to your preference.
+
+id: kb-010
+topic: storage
+text: Keep unopened cold brew refrigerated and follow the expiry date printed on the bottle.
+
+id: kb-011
+topic: instant-coffee
+text: To prepare Daily Brew instant coffee, add one serving to hot water and stir until dissolved.
+
+id: kb-012
+topic: ingredients
+text: Check the product packaging for the complete ingredient list and allergen information.
+
+id: kb-013
+topic: offers
+text: Customers should check the official Daily Brew website for currently active discounts and promotional codes.
+
+id: kb-014
+topic: orders
+text: Customers need to provide their order number to the support team for order-status assistance.
+
+id: kb-015
+topic: payments
+text: If a payment is deducted but an order confirmation is not received, contact the support team with the payment reference.
+
+id: kb-016
+topic: returns
+text: For damaged or incorrect products, customers should contact the support team with their order number and product photographs.
+
+id: kb-017
+topic: caffeine
+text: Caffeine sensitivity varies between individuals. Customers concerned about caffeine intake should consult their doctor.
+
+id: kb-018
+topic: brewing
+text: Cold brew can be diluted with cold water or milk according to taste.
+
+id: kb-019
+topic: products
+text: Daily Brew sells cold brew, coffee beans, and instant coffee.
+
+id: kb-020
+topic: support
+text: Customers can contact the Daily Brew support team for questions that are not answered in the knowledge base.
